@@ -1,7 +1,7 @@
 This page is divided into two sections:
 
-- The [roadmap](#Roadmap) lists planned releases.
-- There is a list of [projects](#Projects) to be done or looked at eventually :)
+- The [roadmap](#roadmap) lists planned releases.
+- There is a list of [projects](#projects) to be done or looked at eventually :)
 
 If you would like to discuss anything here, or make major alterations, please
 see [contact][contact] information in the `README`. If you would like to simply
