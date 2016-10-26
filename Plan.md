@@ -1,0 +1,184 @@
+# Plan
+
+This page is divided into two sections:
+
+- The [roadmap](#Roadmap) lists planned releases.
+- There is a list of [projects](#Projects) to be done or looked at eventually :)
+
+If you would like to discuss anything here, or make major alterations, please
+see [contact][contact] information in the `README`. If you would like to simply
+add information on a project, for example, you are welcome to edit the wiki
+directly.
+
+[contact]: https://github.com/ocsigen/lwt#contact
+
+<br>
+
+## Roadmap
+
+The immediate goal is to continue making Lwt easier to maintain, firstly by
+extending automated testing to more supported platforms. See
+[#249](https://github.com/ocsigen/lwt/issues/249). Next after this is greatly
+improving the documentation.
+
+#### 2.6.0: any day now...
+
+See [#275](https://github.com/ocsigen/lwt/issues/275).
+
+#### 2.7.0: around 1 January 2017
+
+- Drop support for OCaml 4.01, so Lwt can use `[@@ocaml.deprecated]`
+annotations – which will be included in that release.
+
+<br>
+
+## Projects
+
+This is a list of self-contained project-sized tasks that would improve Lwt.
+They are listed roughly in order of increasing estimated difficulty.
+
+#### Factor out `Lwt_pqueue` and `Lwt_sequence` (easy)
+
+[`Lwt_pqueue`][Lwt_pqueue] is a priority queue (implemented as a min-heap), and
+[`Lwt_sequence`][Lwt_sequence] is a (mutable) doubly-linked list. These modules
+should be provided by other libraries that Lwt should depend on. They should not
+be exposed by or maintained in Lwt.
+
+It would be nice to either get them added to the standard library, or to select
+or create a lightweight library (or two) providing them, for Lwt to depend on.
+
+`Lwt_sequence` is currently [mentioned in the API][sequence_api], so that will
+have to be changed/removed. `Lwt_pqueue` is an implementation detail, with
+respect to Lwt.
+
+See [#135][issue_135].
+
+[Lwt_pqueue]: http://ocsigen.org/lwt/2.5.2/api/Lwt_pqueue
+[Lwt_sequence]: http://ocsigen.org/lwt/2.5.2/api/Lwt_sequence
+[sequence_api]: http://ocsigen.org/lwt/2.5.2/api/Lwt#VALadd_task_r
+[issue_135]: https://github.com/ocsigen/lwt/issues/135
+
+#### Factor out some leaf modules (easy)
+
+[`Lwt_glib`][Lwt_glib] and [`Lwt_ssl`][Lwt_ssl] are leaf modules that nothing
+else in Lwt depends on, and also seem like they could be their own libraries.
+Perhaps they should be maintained separately. Ideally, this would be done by
+people with a particular interest in them.
+
+This may also be true of [`Lwt_process`][Lwt_process] and
+[`Lwt_react`][Lwt_react], and other modules, but it is not as obvious.
+
+See [#41][issue_41], [#9][issue_9].
+
+[Lwt_process]: http://ocsigen.org/lwt/2.5.2/api/Lwt_process
+[Lwt_react]: http://ocsigen.org/lwt/2.5.2/api/Lwt_react
+[Lwt_glib]: http://ocsigen.org/lwt/2.5.2/api/Lwt_glib
+[Lwt_ssl]: http://ocsigen.org/lwt/2.5.2/api/Lwt_ssl
+[issue_41]: https://github.com/ocsigen/lwt/issues/41
+[issue_9]: https://github.com/ocsigen/lwt/issues/9
+
+#### Flambda and `Lwt.return_xyz` (easy)
+
+[`Lwt.return_unit`][pre_allocated], `Lwt.return_none`, etc., might have been
+made obsolete by [Flambda][flambda]. If so, it is best to deprecate them, and
+remove them completely when usage of Flambda becomes common.
+
+[pre_allocated]: http://ocsigen.org/lwt/2.5.2/api/Lwt#3_Preallocatedthreads
+[flambda]: http://caml.inria.fr/pub/docs/manual-ocaml/flambda.html
+
+#### Set up coverage analysis (easy)
+
+Get coverage reports using a combination of [Bisect_ppx][bisect], [gcov][gcov],
+and/or other tools. This should help with ordering the writing of test cases, of
+which Lwt does not have nearly enough at the moment.
+
+[bisect]: https://github.com/aantron/bisect_ppx
+[gcov]: https://gcc.gnu.org/onlinedocs/gcc/Gcov.html
+
+#### Run a FUSE filesystem during testing to simulate delays (easy)
+
+This would help test that Lwt I/O functions actually don't block the whole
+process. It is possible to write a [FUSE][fuse] filesystem that can be asked to
+delay completion of certain filesystem calls, and run it in Travis during
+automated testing.
+
+[fuse]: https://github.com/libfuse/libfuse
+
+#### Unify `Lwt_unix` and `Lwt_bytes` (medium, may be blocked)
+
+The functions in [`Lwt_bytes`][Lwt_bytes] can be divided into four groups:
+
+1. Wrappers of functions in `Bigarray` (e.g. [`get`][bytes-get]).
+2. Unix system call wrappers whose signatures inherently involve Bigarrays (e.g.
+   [`map_file`][bytes-map-file]).
+3. Unix system call wrappers which duplicate those in [`Lwt_unix`][Lwt_unix],
+   but whose signatures allow Bigarrays instead of strings (e.g.
+   [`read`][bytes-read]; compare [`Lwt_unix.read`][unix-read]).
+4. Apparently-unique functions such as [`proxy`][bytes-proxy].
+
+Perhaps with modular implicits, all this can be moved into `Lwt_unix`. (1) and
+(4) might remain in `Lwt_bytes`, or go into some helper sub-module of
+`Lwt_unix`, or elsewhere. (2) would be merged directly into `Lwt_unix`, and (3)
+would be reconciled with the corresponding `Lwt_unix` functions using modular
+implicits.
+
+[Lwt_bytes]: http://ocsigen.org/lwt/2.5.2/api/Lwt_bytes
+[Lwt_unix]: http://ocsigen.org/lwt/2.5.2/api/Lwt_unix
+[bytes-get]: http://ocsigen.org/lwt/2.5.2/api/Lwt_bytes#VALget
+[bytes-map-file]: http://ocsigen.org/lwt/2.5.2/api/Lwt_bytes#VALmap_file
+[bytes-read]: http://ocsigen.org/lwt/2.5.2/api/Lwt_bytes#VALread
+[unix-read]: http://ocsigen.org/lwt/2.5.2/api/Lwt_unix#VALread
+[bytes-proxy]: http://ocsigen.org/lwt/2.5.2/api/Lwt_bytes#VALproxy
+
+#### Correct, replace, or factor out `Lwt_stream` (hard)
+
+See [#250][issue_250].
+
+[issue_250]: https://github.com/ocsigen/lwt/issues/250
+
+#### Re-work cancelation (hard)
+
+In current Lwt, it is not clear what happens when one calls
+[`Lwt_cancel`][lwt-cancel].
+
+- Some threads, including all threads created with the primitive
+  [`Lwt.wait`][lwt-wait], are not cancelable, and nothing happens. This may not
+  be intuitive.
+- If a thread waiting for another thread, the cancelation is propagated to that
+  thread. In the current implementation, this can have
+  [surprising results][issue_283] when multiple cancelable leaf threads are
+  waiting on a shared cancelable thread.
+
+At least, it should be clearly documented which threads are not cancelable, and
+the linked issue should be fixed as a bug. However, it may be better to
+eventually do some combination of the following:
+
+- Make threads cancelable by default, i.e. `Lwt.wait` behaves like the current
+  [`Lwt.task`][lwt-task], and [`Lwt.no_cancel`][lwt-no_cancel] is required to
+  opt into non-cancelability.
+- Redesign how cancelation is propagated.
+- Raise an exception by default if a non-cancelable thread is canceled.
+- Overkill: try to capture cancelability using the type system.
+- Something else.
+
+It's not clear which of these is really even necessary, but the interface does
+seem a bit incorrect right now. This project is very complicated by the need to
+maintain as much backwards compatibility as possible.
+
+[lwt-cancel]: http://ocsigen.org/lwt/2.5.2/api/Lwt#VALcancel
+[lwt-wait]: http://ocsigen.org/lwt/2.5.2/api/Lwt#VALwait
+[lwt-task]: http://ocsigen.org/lwt/2.5.2/api/Lwt#VALtask
+[lwt-no_cancel]: http://ocsigen.org/lwt/2.5.2/api/Lwt#VALno_cancel
+[issue_283]: https://github.com/ocsigen/lwt/issues/283
+
+#### Document everything (hard)
+
+There is a lot of missing documentation, e.g. it is largely absent from
+[`Lwt_process`][Lwt_process]. This requires a lot of code reading and comment
+writing to fix.
+
+[Lwt_process]: http://ocsigen.org/lwt/2.5.2/api/Lwt_process
+
+#### Test much more thoroughly (hard)
+
+This is tedious, and the amount of work is large.
