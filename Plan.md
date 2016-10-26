@@ -1,5 +1,3 @@
-# Plan
-
 This page is divided into two sections:
 
 - The [roadmap](#Roadmap) lists planned releases.
