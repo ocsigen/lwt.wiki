@@ -19,10 +19,6 @@ extending automated testing to more supported platforms. See
 [#249](https://github.com/ocsigen/lwt/issues/249). Next after this is greatly
 improving the documentation.
 
-#### 2.6.0: any day now...
-
-See [#275](https://github.com/ocsigen/lwt/issues/275).
-
 #### 2.7.0: around 1 January 2017
 
 - Drop support for OCaml 4.01, so Lwt can use `[@@ocaml.deprecated]`
