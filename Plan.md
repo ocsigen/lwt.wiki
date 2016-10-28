@@ -102,6 +102,11 @@ automated testing.
 
 [fuse]: https://github.com/libfuse/libfuse
 
+#### Improve Windows support (medium)
+
+Many system calls have cooperative implementations on Unix, but are blocking, or
+not implemented at all, on Windows.
+
 #### Unify `Lwt_unix` and `Lwt_bytes` (medium, may be blocked)
 
 The functions in [`Lwt_bytes`][Lwt_bytes] can be divided into four groups:
