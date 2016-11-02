@@ -77,6 +77,8 @@ See [#41][issue_41], [#9][issue_9].
 made obsolete by [Flambda][flambda]. If so, it is best to deprecate them, and
 remove them completely when usage of Flambda becomes common.
 
+- Actually, modular implicits may be the feature that is needed to resolve this.
+
 [pre_allocated]: http://ocsigen.org/lwt/2.5.2/api/Lwt#3_Preallocatedthreads
 [flambda]: http://caml.inria.fr/pub/docs/manual-ocaml/flambda.html
 
