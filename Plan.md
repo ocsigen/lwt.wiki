@@ -99,6 +99,10 @@ automated testing.
 
 [fuse]: https://github.com/libfuse/libfuse
 
+#### Run valgrind during automated testing (easy)
+
+nt
+
 #### Improve Windows support (medium)
 
 Many system calls have cooperative implementations on Unix, but are blocking, or
