@@ -24,6 +24,15 @@ improving the documentation.
 - Drop support for OCaml 4.01, so Lwt can use `[@@ocaml.deprecated]`
 annotations – which will be included in that release.
 
+#### 3.0.0: around 1 April 2017
+
+- 2.7.0 will deprecate some APIs in preparation for breaking changes. 3.0.0
+will commit those changes.
+  - `Lwt_io.establish_server` ([#258](https://github.com/ocsigen/lwt/pull/258))
+  - `Lwt_io.shutdown_server` ([#259](https://github.com/ocsigen/lwt/pull/259))
+  - `Lwt_unix.bind` ([#230](https://github.com/ocsigen/lwt/pull/230))
+  - `Lwt_engine.libev` ([#269](https://github.com/ocsigen/lwt/pull/269))
+
 <br>
 
 ## Projects
