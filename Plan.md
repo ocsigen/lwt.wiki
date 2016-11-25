@@ -32,6 +32,8 @@ will commit those changes.
   - `Lwt_io.shutdown_server` ([#259](https://github.com/ocsigen/lwt/pull/259))
   - `Lwt_unix.bind` ([#230](https://github.com/ocsigen/lwt/pull/230))
   - `Lwt_engine.libev` ([#269](https://github.com/ocsigen/lwt/pull/269))
+- 3.0.0 will be immediately preceded by a 2.x.x release that has all work to
+the release date, but not the breaking changes.
 
 <br>
 
