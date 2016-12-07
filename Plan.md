@@ -34,6 +34,9 @@ will commit those changes.
   - `Lwt_engine.libev` ([#269](https://github.com/ocsigen/lwt/pull/269))
 - 3.0.0 will be immediately preceded by a 2.x.x release that has all work to
 the release date, but not the breaking changes.
+- ocamlfind packages `lwt.ssl` and `lwt.glib` are being deprecated. They are
+being replaced by `lwt_ssl` and `lwt_glib`, coming from new OPAM packages with
+the same names.
 
 <br>
 
