@@ -17,12 +17,17 @@ directly.
 The immediate goal is to continue making Lwt easier to maintain, firstly by
 extending automated testing to more supported platforms. See
 [#249](https://github.com/ocsigen/lwt/issues/249). Next after this is greatly
-improving the documentation.
+improving the documentation. See
+[#304](https://github.com/ocsigen/lwt/issues/304).
 
-#### 2.7.0: around 1 January 2017
+#### 2.7.0: 3 January 2017
 
 - Drop support for OCaml 4.01, so Lwt can use `[@@ocaml.deprecated]`
 annotations – which will be included in that release.
+
+#### 2.x.x: around 1 February 2017
+
+- Initial release of the new Lwt manual.
 
 #### 3.0.0: around 1 April 2017
 
@@ -34,9 +39,9 @@ will commit those changes.
   - `Lwt_engine.libev` ([#269](https://github.com/ocsigen/lwt/pull/269))
 - 3.0.0 will be immediately preceded by a 2.x.x release that has all work to
 the release date, but not the breaking changes.
-- ocamlfind packages `lwt.ssl` and `lwt.glib` are being deprecated. They are
-being replaced by `lwt_ssl` and `lwt_glib`, coming from new OPAM packages with
-the same names.
+- ocamlfind packages `lwt.ssl`, `lwt.glib`, `lwt.react` are being deprecated.
+They are being replaced by `lwt_ssl`, `lwt_glib`, `lwt_react`, coming from new
+OPAM packages with the same names.
 
 <br>
 
@@ -75,6 +80,10 @@ people with a particular interest in them.
 
 This may also be true of [`Lwt_process`][Lwt_process] and
 [`Lwt_react`][Lwt_react], and other modules, but it is not as obvious.
+
+`Lwt_glib`, `Lwt_ssl`, `Lwt_react` are now in
+[separate OPAM packages](https://github.com/ocsigen/lwt/pull/301) as of Lwt
+2.7.0, but still maintained together with the main Lwt.
 
 See [#41][issue_41], [#9][issue_9].
 
@@ -194,6 +203,8 @@ maintain as much backwards compatibility as possible.
 There is a lot of missing documentation, e.g. it is largely absent from
 [`Lwt_process`][Lwt_process]. This requires a lot of code reading and comment
 writing to fix.
+
+Being worked on in [#304](https://github.com/ocsigen/lwt/issues/304).
 
 [Lwt_process]: http://ocsigen.org/lwt/2.5.2/api/Lwt_process
 
