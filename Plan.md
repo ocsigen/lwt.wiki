@@ -41,7 +41,7 @@ will commit those changes.
 the release date, but not the breaking changes.
 - ocamlfind packages `lwt.ssl`, `lwt.glib`, `lwt.react` are being deprecated.
 They are being replaced by `lwt_ssl`, `lwt_glib`, `lwt_react`, coming from new
-OPAM packages with the same names.
+OPAM packages with the same names ([#301](https://github.com/ocsigen/lwt/pull/301)).
 
 <br>
 
