@@ -210,3 +210,11 @@ This is tedious, and the amount of work is large.
 #### Add bindings for NodeJS and publish in npm (hard, but not that hard)
 
 See [#270](https://github.com/ocsigen/lwt/issues/270).
+
+#### Reconcile Lwt and Async (hard)
+
+nt
+
+#### Port Lwt to multicore effects (hard)
+
+nt
