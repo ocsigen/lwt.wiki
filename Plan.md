@@ -20,19 +20,14 @@ extending automated testing to more supported platforms. See
 improving the documentation. See
 [#304](https://github.com/ocsigen/lwt/issues/304).
 
-#### 2.7.0: 3 January 2017
-
-- Drop support for OCaml 4.01, so Lwt can use `[@@ocaml.deprecated]`
-annotations – which will be included in that release.
-
 #### 2.x.x: around 1 February 2017
 
 - Initial release of the new Lwt manual.
 
-#### 3.0.0: around 1 April 2017
+#### 3.0.0: around 6 April 2017
 
 - 2.7.0 will deprecate some APIs in preparation for breaking changes. 3.0.0
-will commit those changes.
+will commit those changes ([#308](https://github.com/ocsigen/lwt/issues/308)).
   - `Lwt_io.establish_server` ([#258](https://github.com/ocsigen/lwt/pull/258))
   - `Lwt_io.shutdown_server` ([#259](https://github.com/ocsigen/lwt/pull/259))
   - `Lwt_unix.bind` ([#230](https://github.com/ocsigen/lwt/pull/230))
@@ -211,3 +206,7 @@ Being worked on in [#304](https://github.com/ocsigen/lwt/issues/304).
 #### Test much more thoroughly (hard)
 
 This is tedious, and the amount of work is large.
+
+#### Add bindings for NodeJS and publish in npm (hard, but not that hard)
+
+See [#270](https://github.com/ocsigen/lwt/issues/270).
