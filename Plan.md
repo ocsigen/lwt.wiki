@@ -20,7 +20,7 @@ extending automated testing to more supported platforms. See
 improving the documentation. See
 [#304](https://github.com/ocsigen/lwt/issues/304).
 
-#### 2.x.x: around 1 February 2017
+#### 2.x.x: in February 2017
 
 - Initial release of the new Lwt manual.
 
@@ -104,6 +104,9 @@ made obsolete by [Flambda][flambda]. If so, it is best to deprecate them.
 Get coverage reports using a combination of [Bisect_ppx][bisect], [gcov][gcov],
 and/or other tools. This should help with ordering the writing of test cases, of
 which Lwt does not have nearly enough at the moment.
+
+OCaml part being worked on in branch
+[`coverage`](https://github.com/ocsigen/lwt/tree/coverage).
 
 [bisect]: https://github.com/aantron/bisect_ppx
 [gcov]: https://gcc.gnu.org/onlinedocs/gcc/Gcov.html
