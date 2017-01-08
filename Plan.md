@@ -89,6 +89,12 @@ See [#41][issue_41], [#9][issue_9].
 [issue_41]: https://github.com/ocsigen/lwt/issues/41
 [issue_9]: https://github.com/ocsigen/lwt/issues/9
 
+#### Develop/Improve/Maintain a good Lwt_parallel module
+
+"How to run a parallel task with lwt" is a common question. Async has a library for this purpose. There currently exists the [lwt-parallel](https://github.com/ivg/parallel) but this could deserve to be in Lwt itself (and would be an occasion to improve/document it better).
+
+Mfp expressed ideas on how to improve this, see this logs: https://irclog.whitequark.org/ocaml/2016-12-15#1481828463-1481829909;
+
 #### Flambda and `Lwt.return_xyz` (easy)
 
 [`Lwt.return_unit`][pre_allocated], `Lwt.return_none`, etc., might have been
