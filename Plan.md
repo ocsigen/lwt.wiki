@@ -20,10 +20,6 @@ extending automated testing to more supported platforms. See
 improving the documentation. See
 [#304](https://github.com/ocsigen/lwt/issues/304).
 
-#### 2.x.x: in February 2017
-
-- Initial release of the new Lwt manual.
-
 #### 3.0.0: around 6 April 2017
 
 - 2.7.0 will deprecate some APIs in preparation for breaking changes. 3.0.0
