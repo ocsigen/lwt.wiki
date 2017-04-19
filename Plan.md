@@ -14,25 +14,12 @@ directly.
 
 ## Roadmap
 
-The immediate goal is to continue making Lwt easier to maintain, firstly by
-extending automated testing to more supported platforms. See
-[#249](https://github.com/ocsigen/lwt/issues/249). Next after this is greatly
+The immediate goal is to continue making Lwt easier to maintain, including by writing more tests. See, for example,
+[#339](https://github.com/ocsigen/lwt/pull/339). Next after this is greatly
 improving the documentation. See
 [#304](https://github.com/ocsigen/lwt/issues/304).
 
-#### 3.0.0: around 6 April 2017
-
-- 2.7.0 will deprecate some APIs in preparation for breaking changes. 3.0.0
-will commit those changes ([#308](https://github.com/ocsigen/lwt/issues/308)).
-  - `Lwt_io.establish_server` ([#258](https://github.com/ocsigen/lwt/pull/258))
-  - `Lwt_io.shutdown_server` ([#259](https://github.com/ocsigen/lwt/pull/259))
-  - `Lwt_unix.bind` ([#230](https://github.com/ocsigen/lwt/pull/230))
-  - `Lwt_engine.libev` ([#269](https://github.com/ocsigen/lwt/pull/269))
-- 3.0.0 will be immediately preceded by a 2.x.x release that has all work to
-the release date, but not the breaking changes.
-- ocamlfind packages `lwt.ssl`, `lwt.glib`, `lwt.react` are being deprecated.
-They are being replaced by `lwt_ssl`, `lwt_glib`, `lwt_react`, coming from new
-OPAM packages with the same names ([#301](https://github.com/ocsigen/lwt/pull/301)).
+No specific releases are planned at the moment. The project will probably release bugfixes around 19 July 2017, which is three months after the latest release (3.0.0) became installable from OPAM.
 
 <br>
 
