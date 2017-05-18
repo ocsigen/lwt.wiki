@@ -42,12 +42,12 @@ or create a lightweight library (or two) providing them, for Lwt to depend on.
 have to be changed/removed. `Lwt_pqueue` is an implementation detail, with
 respect to Lwt.
 
-See [#135][issue_135].
+See [#360][issue_360].
 
 [Lwt_pqueue]: http://ocsigen.org/lwt/2.5.2/api/Lwt_pqueue
 [Lwt_sequence]: http://ocsigen.org/lwt/2.5.2/api/Lwt_sequence
 [sequence_api]: http://ocsigen.org/lwt/2.5.2/api/Lwt#VALadd_task_r
-[issue_135]: https://github.com/ocsigen/lwt/issues/135
+[issue_360]: https://github.com/ocsigen/lwt/issues/135
 
 #### Factor out some leaf modules (easy)
 
