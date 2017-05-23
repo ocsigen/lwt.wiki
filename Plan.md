@@ -1,12 +1,4 @@
-This page is divided into two sections:
-
-- The [roadmap](#roadmap) lists planned releases.
-- There is a list of [projects](#projects) to be done or looked at eventually :)
-
-If you would like to discuss anything here, or make major alterations, please
-see [contact][contact] information in the `README`. If you would like to simply
-add information on a project, for example, you are welcome to edit the wiki
-directly.
+Feel free to edit this wiki, but please don't deface it :) If you'd like to discuss anything here with real people, please see the [contact information][contact] in the Lwt `README` :)
 
 [contact]: https://github.com/ocsigen/lwt#contact
 
@@ -18,11 +10,24 @@ Current work focuses on giving Lwt a new manual. See [#304](https://github.com/o
 
 **3.1.0: around 19 July 2017**
 
-A minor release, adding some features and announcing breaking changes. See the [3.1.0 milestone](https://github.com/ocsigen/lwt/milestone/8).
+- Add [`Lwt_io.establish_server_with_client_address`](https://ocsigen.org/lwt/dev/api/Lwt_io#VALestablish_server_with_client_address) ([#346](https://github.com/ocsigen/lwt/pull/346)).
+- Warn about upcoming deletion of `lwt.simple-top` in 4.0.0 ([#371](https://github.com/ocsigen/lwt/issues/371)).
+- Deprecate [`Lwt.ignore_result`](https://ocsigen.org/lwt/dev/api/Lwt#VALignore_result) ([#359](https://github.com/ocsigen/lwt/issues/359)).
+- Bug: when using [`Lwt_unix.of_unix_file_descr`](https://ocsigen.org/lwt/dev/api/Lwt_unix#VALof_unix_file_descr) don't call `Unix.set_nonblock` or `Unix.clear_nonblock` on fds used only for metadata ([#358](https://github.com/ocsigen/lwt/pull/358)).
+- Deprecate [`Lwt.wakeup`](https://ocsigen.org/lwt/dev/api/Lwt#VALwakeup) and related functions in favor of [`Lwt.wakeup_later`](https://ocsigen.org/lwt/dev/api/Lwt#VALwakeup_later) (part of [#329](https://github.com/ocsigen/lwt/issues/329)).
+- Prepare to factor out the PPX into its own package ([#338](https://github.com/ocsigen/lwt/issues/338)).
+
+See the [3.1.0 milestone](https://github.com/ocsigen/lwt/milestone/8).
+
+**4.0.0: October 2017 or later**
+
+
 
 <br>
 
 ## Projects
+
+Note: this project list is pretty much deprecated, because it was never visible enough to Lwt users and potential contributors.
 
 This is a list of self-contained project-sized tasks that would improve Lwt.
 They are listed roughly in order of increasing estimated difficulty.
