@@ -14,12 +14,11 @@ directly.
 
 ## Roadmap
 
-The immediate goal is to continue making Lwt easier to maintain, including by writing more tests. See, for example,
-[#339](https://github.com/ocsigen/lwt/pull/339). Next after this is greatly
-improving the documentation. See
-[#304](https://github.com/ocsigen/lwt/issues/304).
+Current work focuses on giving Lwt a new manual. See [#304](https://github.com/ocsigen/lwt/issues/304).
 
-No specific releases are planned at the moment. The project will probably release bugfixes around 19 July 2017, which is three months after the latest release (3.0.0) became installable from OPAM.
+**3.1.0: around 19 July 2017**
+
+A minor release, adding some features and announcing breaking changes. See the [3.1.0 milestone](https://github.com/ocsigen/lwt/milestone/8).
 
 <br>
 
