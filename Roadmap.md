@@ -1,6 +1,16 @@
-Current work focuses on giving Lwt a new manual. See [#304](https://github.com/ocsigen/lwt/issues/304).
+Current large projects are:
+- Give Lwt a new manual ([#304](https://github.com/ocsigen/lwt/issues/304)).
+- Improve internal docs ([#354](https://github.com/ocsigen/lwt/pull/354)).
+- Port to jbuilder ([#374](https://github.com/ocsigen/lwt/pull/374)).
 
-**3.1.0: around 19 July 2017**
+Upcoming large projects:
+- Port to multicore effects.
+- Port to work better with JavaScript promises.
+- Publish in NPM.
+- Use libuv for the Unix binding ([#328](https://github.com/ocsigen/lwt/issues/328)).
+- Create a Node.js binding, isomorphic to the libuv Unix binding ([#270](https://github.com/ocsigen/lwt/issues/270)).
+
+#### 3.1.0: around 19 July 2017
 
 See the [3.1.0 milestone](https://github.com/ocsigen/lwt/milestone/8).
 
@@ -17,7 +27,7 @@ See the [3.1.0 milestone](https://github.com/ocsigen/lwt/milestone/8).
 - Fix [`Lwt.npick`](http://ocsigen.org/lwt/dev/api/Lwt#VALnpick) ([#340](https://github.com/ocsigen/lwt/issues/340)).
 - Add `Lwt_unix.getcwd` ([#342](https://github.com/ocsigen/lwt/issues/342)).
 
-**4.0.0: October 2017 or later**
+#### 4.0.0: October 2017 or later
 
 - Move the PPX into its own package ([#338](https://github.com/ocsigen/lwt/issues/338)).
 - Move the Camlp4 extension into its own package ([#370](https://github.com/ocsigen/lwt/issues/370)).
