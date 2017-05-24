@@ -10,24 +10,32 @@ Current work focuses on giving Lwt a new manual. See [#304](https://github.com/o
 
 **3.1.0: around 19 July 2017**
 
+See the [3.1.0 milestone](https://github.com/ocsigen/lwt/milestone/8).
+
 - Add [`Lwt_io.establish_server_with_client_address`](https://ocsigen.org/lwt/dev/api/Lwt_io#VALestablish_server_with_client_address) ([#346](https://github.com/ocsigen/lwt/pull/346)).
 - Warn about upcoming deletion of `lwt.simple-top` in 4.0.0 ([#371](https://github.com/ocsigen/lwt/issues/371)).
 - Deprecate [`Lwt.ignore_result`](https://ocsigen.org/lwt/dev/api/Lwt#VALignore_result) ([#359](https://github.com/ocsigen/lwt/issues/359)).
 - Bug: when using [`Lwt_unix.of_unix_file_descr`](https://ocsigen.org/lwt/dev/api/Lwt_unix#VALof_unix_file_descr) don't call `Unix.set_nonblock` or `Unix.clear_nonblock` on fds used only for metadata ([#358](https://github.com/ocsigen/lwt/pull/358)).
 - Deprecate [`Lwt.wakeup`](https://ocsigen.org/lwt/dev/api/Lwt#VALwakeup) and related functions in favor of [`Lwt.wakeup_later`](https://ocsigen.org/lwt/dev/api/Lwt#VALwakeup_later) (part of [#329](https://github.com/ocsigen/lwt/issues/329)).
 - Prepare to factor out the PPX into its own package ([#338](https://github.com/ocsigen/lwt/issues/338)).
-
-See the [3.1.0 milestone](https://github.com/ocsigen/lwt/milestone/8).
+- Prepare to factor out the Camlp4 extension into its own package ([#370](https://github.com/ocsigen/lwt/issues/370)).
+- Make more of the `Lwt_list` functions tail-recursive ([#347](https://github.com/ocsigen/lwt/pull/347)).
+- Add scoped temporary file functions ([#336](https://github.com/ocsigen/lwt/issues/336)).
+- Fix some locations in the PPX ([#337](https://github.com/ocsigen/lwt/issues/337)).
+- Fix [`Lwt.npick`](http://ocsigen.org/lwt/dev/api/Lwt#VALnpick) ([#340](https://github.com/ocsigen/lwt/issues/340)).
+- Add `Lwt_unix.getcwd` ([#342](https://github.com/ocsigen/lwt/issues/342)).
 
 **4.0.0: October 2017 or later**
 
-
+- Move the PPX into its own package ([#338](https://github.com/ocsigen/lwt/issues/338)).
+- Move the Camlp4 extension into its own package ([#370](https://github.com/ocsigen/lwt/issues/370)).
+- Remove `lwt.simple-top` ([#371](https://github.com/ocsigen/lwt/issues/371)).
 
 <br>
 
 ## Projects
 
-Note: this project list is pretty much deprecated, because it was never visible enough to Lwt users and potential contributors.
+**Note**: this project list is pretty much deprecated, because it was never visible enough to Lwt users and potential contributors.
 
 This is a list of self-contained project-sized tasks that would improve Lwt.
 They are listed roughly in order of increasing estimated difficulty.
