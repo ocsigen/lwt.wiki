@@ -1,14 +1,18 @@
-Current large projects are:
+### Current large projects
+
 - Give Lwt a new manual ([#304](https://github.com/ocsigen/lwt/issues/304)).
 - Improve internal docs ([#354](https://github.com/ocsigen/lwt/pull/354)).
 - Port to jbuilder ([#374](https://github.com/ocsigen/lwt/pull/374)).
 
-Upcoming large projects:
+### Upcoming large projects
+
 - Port to multicore effects.
 - Port to work better with JavaScript promises.
 - Publish in NPM.
 - Use libuv for the Unix binding ([#328](https://github.com/ocsigen/lwt/issues/328)).
 - Create a Node.js binding, isomorphic to the libuv Unix binding ([#270](https://github.com/ocsigen/lwt/issues/270)).
+
+### Planned releases
 
 #### 3.1.0: around 19 July 2017
 
