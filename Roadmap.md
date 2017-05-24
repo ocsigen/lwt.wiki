@@ -1,11 +1,3 @@
-Feel free to edit this wiki, but please don't deface it :) If you'd like to discuss anything here with real people, please see the [contact information][contact] in the Lwt `README` :)
-
-[contact]: https://github.com/ocsigen/lwt#contact
-
-<br>
-
-## Roadmap
-
 Current work focuses on giving Lwt a new manual. See [#304](https://github.com/ocsigen/lwt/issues/304).
 
 **3.1.0: around 19 July 2017**
@@ -31,7 +23,7 @@ See the [3.1.0 milestone](https://github.com/ocsigen/lwt/milestone/8).
 - Move the Camlp4 extension into its own package ([#370](https://github.com/ocsigen/lwt/issues/370)).
 - Remove `lwt.simple-top` ([#371](https://github.com/ocsigen/lwt/issues/371)).
 
-<br>
+<br><br><br><br>
 
 ## Projects
 
