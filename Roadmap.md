@@ -2,9 +2,12 @@ Everything here is subject to discussion – please don't hesitate to [reach out
 
 ### Current large projects
 
+Lwt currently has a lot of technical debt – code that is difficult to read and otherwise maintain. This paralyzes the project to a degree. We want to reduce this considerably.
+
 - Give Lwt a new manual ([#304](https://github.com/ocsigen/lwt/issues/304)).
 - Improve internal docs ([#354](https://github.com/ocsigen/lwt/pull/354)).
 - Port to jbuilder ([#374](https://github.com/ocsigen/lwt/pull/374)).
+- Write lots of test cases ([#385](https://github.com/ocsigen/lwt/issues/385)).
 
 ### Upcoming large projects
 
