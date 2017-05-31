@@ -1,3 +1,5 @@
+Everything here is subject to discussion – please don't hesitate to [reach out](https://github.com/ocsigen/lwt#contact) if you have any question, or want to otherwise talk about Lwt plans.
+
 ### Current large projects
 
 - Give Lwt a new manual ([#304](https://github.com/ocsigen/lwt/issues/304)).
