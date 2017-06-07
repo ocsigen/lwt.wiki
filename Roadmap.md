@@ -18,6 +18,7 @@ Lwt currently has a lot of technical debt – code that is difficult to read and
 - Create a Node.js binding, isomorphic to the libuv Unix binding ([#270](https://github.com/ocsigen/lwt/issues/270)).
 - Merge in [tracing](http://roscidus.com/blog/blog/2014/10/27/visualising-an-asynchronous-monad/) ([#180](https://github.com/ocsigen/lwt/issues/180)).
 - Improve stack traces (see [lwt-owee](https://github.com/let-def/lwt-owee)).
+- Lwt [stability](https://github.com/ocsigen/lwt/projects/1) and stress tests ([#372](https://github.com/ocsigen/lwt/issues/372)).
 
 <br/>
 
