@@ -4,10 +4,10 @@ Everything here is subject to discussion – please don't hesitate to [reach out
 
 Lwt currently has a lot of technical debt – code that is difficult to read and otherwise maintain. This paralyzes the project to a degree. We want to reduce this considerably.
 
-- Give Lwt a new manual ([#304](https://github.com/ocsigen/lwt/issues/304)).
-- Improve internal docs ([#354](https://github.com/ocsigen/lwt/pull/354)).
+- Give Lwt a new manual ([New docs project](https://github.com/ocsigen/lwt/projects/2)).
+- Improve internal docs (including [#354](https://github.com/ocsigen/lwt/pull/354)).
 - Port to jbuilder ([#374](https://github.com/ocsigen/lwt/pull/374)).
-- Write lots of test cases ([#385](https://github.com/ocsigen/lwt/issues/385)).
+- Write lots of test cases (including [#385](https://github.com/ocsigen/lwt/issues/385)).
 
 ### Upcoming large projects
 
@@ -17,8 +17,11 @@ Lwt currently has a lot of technical debt – code that is difficult to read and
 - Use libuv for the Unix binding ([#328](https://github.com/ocsigen/lwt/issues/328)).
 - Create a Node.js binding, isomorphic to the libuv Unix binding ([#270](https://github.com/ocsigen/lwt/issues/270)).
 - Merge in [tracing](http://roscidus.com/blog/blog/2014/10/27/visualising-an-asynchronous-monad/) ([#180](https://github.com/ocsigen/lwt/issues/180)).
-- Improve stack traces (see [lwt-owee](https://github.com/let-def/lwt-owee)).
+- Improve stack traces (e.g., see [lwt-owee](https://github.com/let-def/lwt-owee)).
 - Lwt [stability](https://github.com/ocsigen/lwt/projects/1) and stress tests ([#372](https://github.com/ocsigen/lwt/issues/372)).
+- Reorganize the API, perhaps using module aliases.
+- Tweak the semantics (including [#329](https://github.com/ocsigen/lwt/issues/329)).
+- Prepare for modular implicits.
 
 <br/>
 
