@@ -6,7 +6,7 @@ Lwt currently has a lot of technical debt – code that is difficult to read and
 
 - Give Lwt a new manual ([New docs project](https://github.com/ocsigen/lwt/projects/2)).
 - Improve internal docs (including [#354](https://github.com/ocsigen/lwt/pull/354)).
-- Port to jbuilder ([#374](https://github.com/ocsigen/lwt/pull/374)).
+- Improve packaging and the build system ([#41](https://github.com/ocsigen/lwt/pull/41)).
 - Write lots of test cases (including [#385](https://github.com/ocsigen/lwt/issues/385)).
 - Lwt [stability](https://github.com/ocsigen/lwt/projects/1) and stress tests ([#372](https://github.com/ocsigen/lwt/issues/372)).
 
