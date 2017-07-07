@@ -29,7 +29,7 @@ Lwt currently has a lot of technical debt – code that is difficult to read and
 
 #### 3.1.0: around 19 July 2017
 
-See the [3.1.0 milestone](https://github.com/ocsigen/lwt/milestone/8).
+See the [3.1.0 milestone](https://github.com/ocsigen/lwt/milestone/8). Some of it will probably get pushed to a 3.2.0 release.
 
 - Add [`Lwt_io.establish_server_with_client_address`](https://ocsigen.org/lwt/dev/api/Lwt_io#VALestablish_server_with_client_address) ([#346](https://github.com/ocsigen/lwt/pull/346)).
 - Warn about upcoming deletion of `lwt.simple-top` in 4.0.0 ([#371](https://github.com/ocsigen/lwt/issues/371)).
