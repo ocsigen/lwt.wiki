@@ -7,8 +7,7 @@ Lwt currently has a lot of technical debt – code that is difficult to read and
 - Give Lwt a new manual ([New docs project](https://github.com/ocsigen/lwt/projects/2)).
 - Improve internal docs (including [#354](https://github.com/ocsigen/lwt/pull/354)).
 - Improve packaging and the build system ([#41](https://github.com/ocsigen/lwt/pull/41)).
-- Write lots of test cases (including [#385](https://github.com/ocsigen/lwt/issues/385)).
-- Lwt [stability](https://github.com/ocsigen/lwt/projects/1) and stress tests ([#372](https://github.com/ocsigen/lwt/issues/372)).
+- Write lots of [test cases](https://github.com/ocsigen/lwt/issues?utf8=%E2%9C%93&q=label%3Aeasy%20is%3Aopen%20test%20), also for the Unix binding.
 
 ### Upcoming large projects
 
@@ -27,24 +26,12 @@ Lwt currently has a lot of technical debt – code that is difficult to read and
 
 ### Planned releases
 
-#### 3.1.0: around 19 July 2017
+#### 3.2.0: Early fall 2017
 
-See the [3.1.0 milestone](https://github.com/ocsigen/lwt/milestone/8). Some of it will probably get pushed to a 3.2.0 release.
+- Begin factoring out some packages, like the PPX and the Camlp4 extension.
+- Study changing the semantics of `Lwt.bind` ([#329](https://github.com/ocsigen/lwt/issues/329)).
 
-- Add [`Lwt_io.establish_server_with_client_address`](https://ocsigen.org/lwt/dev/api/Lwt_io#VALestablish_server_with_client_address) ([#346](https://github.com/ocsigen/lwt/pull/346)).
-- Warn about upcoming deletion of `lwt.simple-top` in 4.0.0 ([#371](https://github.com/ocsigen/lwt/issues/371)).
-- Deprecate [`Lwt.ignore_result`](https://ocsigen.org/lwt/dev/api/Lwt#VALignore_result) ([#359](https://github.com/ocsigen/lwt/issues/359)).
-- Bug: when using [`Lwt_unix.of_unix_file_descr`](https://ocsigen.org/lwt/dev/api/Lwt_unix#VALof_unix_file_descr) don't call `Unix.set_nonblock` or `Unix.clear_nonblock` on fds used only for metadata ([#358](https://github.com/ocsigen/lwt/pull/358)).
-- Deprecate [`Lwt.wakeup`](https://ocsigen.org/lwt/dev/api/Lwt#VALwakeup) and related functions in favor of [`Lwt.wakeup_later`](https://ocsigen.org/lwt/dev/api/Lwt#VALwakeup_later) (part of [#329](https://github.com/ocsigen/lwt/issues/329)).
-- Prepare to factor out the PPX into its own package ([#338](https://github.com/ocsigen/lwt/issues/338)).
-- Prepare to factor out the Camlp4 extension into its own package ([#370](https://github.com/ocsigen/lwt/issues/370)).
-- Make more of the `Lwt_list` functions tail-recursive ([#347](https://github.com/ocsigen/lwt/pull/347)).
-- Add scoped temporary file functions ([#336](https://github.com/ocsigen/lwt/issues/336)).
-- Fix some locations in the PPX ([#337](https://github.com/ocsigen/lwt/issues/337)).
-- Fix [`Lwt.npick`](http://ocsigen.org/lwt/dev/api/Lwt#VALnpick) ([#340](https://github.com/ocsigen/lwt/issues/340)).
-- Add `Lwt_unix.getcwd` ([#342](https://github.com/ocsigen/lwt/issues/342)).
-
-#### 4.0.0: October 2017 or later
+#### 4.0.0: End of 2017
 
 - Move the PPX into its own package ([#338](https://github.com/ocsigen/lwt/issues/338)).
 - Move the Camlp4 extension into its own package ([#370](https://github.com/ocsigen/lwt/issues/370)).
